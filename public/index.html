@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Alunos - Firestore</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+
+    <div class="header_container">
+        <h1>GESTÃO DE ALUNOS</h1>
+        <h3>Coleção: BD3-NoSQL-Firestore</h3>
+    </div>
+
+    <div class="button_post_container">
+        <button id="btn_post">Cadastrar Novo Aluno</button>
+    </div>
+
+    <div class="posts_container">
+        <h2>Alunos Cadastrados</h2>
+        <div id="lista_alunos_cards"></div>
+    </div>
+
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="form_post_container">
+                <h4>DADOS DO ALUNO</h4>
+                <form id="frm_aluno">
+                    <input type="text" id="txt_nome" placeholder="Nome Completo" required>
+                    <br />
+                    <input type="number" id="txt_rm" placeholder="Número do RM" required>
+                    <br />
+                    <label style="display:block; margin: 10px 0 5px 0; font-size:14px; text-align:left;">Data de Nascimento:</label>
+                    <input type="date" id="txt_data_nasci" required>
+                    <br /><br />
+                    <button type="submit">SALVAR NO FIRESTORE</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
